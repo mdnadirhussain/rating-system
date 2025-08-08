@@ -1,0 +1,58 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body,
+html {
+    height: 100%;
+    width: 100%;
+    background-color: #394EDD;
+}
+
+.parent {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main {
+    height: 160px;
+    width: 300px;
+    background-color: white;
+    border-radius: 8px;
+    border: none;
+}
+
+header {
+    font-size: 18px;
+    font-weight: 600;
+    padding-left: 45px;
+    padding-top: 21px;
+}
+
+.emoji {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 16px;
+}
+
+h1 {
+    font-size: 28px;
+    cursor: pointer;
+}
+
+h3 {
+    font-size: 16px;
+    padding-top: 16px;
+}
+
+.text {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
